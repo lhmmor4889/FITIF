@@ -218,9 +218,9 @@ export default function HomePage() {
         )}
       </section>
 
-      <Link to="/diet" className="home-kidney-card" aria-label="내 신장 상태 · 부담 점검 상세 보기">
-        <div><strong>내 신장 상태 · 부담 점검</strong><span>점검 전</span></div>
-        <p>혈당·혈압·복용약 기반 90일 신장 부담 확인하기</p>
+      <Link to="/diet" className="home-kidney-card" aria-label="신장 · 식단 기록 보기">
+        <div><strong>신장 · 식단 기록</strong><span>분석 미제공</span></div>
+        <p>저장된 영양제와 오늘 식단 기록 확인하기</p>
       </Link>
 
       <DateRecords selected={selected} today={today} />

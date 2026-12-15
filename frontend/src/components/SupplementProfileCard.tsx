@@ -178,7 +178,7 @@ export default function SupplementProfileCard() {
       </div>
 
       <p style={{ margin: "0 0 12px 0", fontSize: "12.5px", color: "#64748b", lineHeight: 1.45 }}>
-        여기에 등록한 건기식은 <strong>맞춤관리 · 신장 부담</strong>의 처방약 교차 검사(예: 오메가3 × 혈전약)와 잔여 영양 한도에 자동 반영됩니다.
+        여기에 등록한 건기식은 <strong>기록용</strong>으로만 저장됩니다. 처방약 교차 검사와 영양 한도 분석은 제공하지 않으니 함께 복용해도 되는지 의사·약사와 상의하세요.
       </p>
 
       <form onSubmit={(e) => void handleAdd(e)} style={{ display: "grid", gap: "8px", marginBottom: "14px" }}>
@@ -363,7 +363,7 @@ export default function SupplementProfileCard() {
             }}
           >
             <ShieldCheck size={14} />
-            약·건기식 병용 검사하기
+            신장 · 식단 기록 보기
           </Link>
           <a
             href="https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHF.do?menu_grp=MENU_NEW01&menu_no=2823"
