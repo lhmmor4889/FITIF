@@ -28,7 +28,7 @@ const complicationMenus = [
   {
     path: "/care/organs/kidney",
     title: "신장 부담 · 맞춤 식단",
-    description: "신장 여과력 추이, 복용약 주의, 맞춤 한식 추천",
+    description: "분석 기능 미제공 · 저장된 영양제와 식단 기록 확인",
     icon: Activity,
   },
   {
